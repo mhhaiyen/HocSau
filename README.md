@@ -27,6 +27,8 @@ Repository này lưu trữ toàn bộ bài tập lý thuyết, bài thực hành
 | [BT03_PerceptronDL_Mai Hoang Hai Yen_3123580068](./BT03_PerceptronDL_Mai%20Hoang%20Hai%20Yen_3123580068) | **Bài tập 03:** Perceptron và mạng học sâu | Cài đặt thuật toán perceptron và làm quen với kiến trúc mạng nơ-ron sâu cơ bản. |
 | [BT04_MLP_Mai Hoang Hai Yen_3123580068](./BT04_MLP_Mai%20Hoang%20Hai%20Yen_3123580068) | **Bài tập 04:** MLP và mạng học sâu | Xây dựng mạng đa tầng (MLP) với các hàm kích hoạt phi tuyến. |
 | [BT05_CNN_Mai Hoang Hai Yen_3123580068.docx](./BT05_CNN_Mai%20Hoang%20Hai%20Yen_3123580068.docx) | **Bài tập 05:** Mạng nơ-ron tích chập (CNN) | Tính toán phép tích chập, Max Pooling, xác định kích thước đặc trưng qua các tầng, xử lý đầu vào độ dài thay đổi (Padding/Truncation, Global Max Pooling) và biểu diễn văn bản với One-hot/Embedding.|
+| [BT06_RNN_Mai Hoang Hai Yen_3123580068.docx](./BT06_RNN_Mai%20Hoang%20Hai%20Yen_3123580068.docx) | **Bài tập 06:** Mạng nơ-ron truy hồi (RNN) | Nhận diện dữ liệu chuỗi, phân loại bài toán (many-to-one, sequence-to-sequence), chứng minh công thức lan truyền xuôi/ngược qua thời gian (BPTT), phân tích hiện tượng triệt tiêu/bùng nổ gradient, so sánh với MLP và tính toán thủ công cập nhật trọng số RNN. |
+| [BT07_DL_NLP_Mai Hoang Hai Yen_3123580068.docx](./BT07_DL_NLP_Mai%20Hoang%20Hai%20Yen_3123580068.docx) | **Bài tập 07:** Học sâu cho Xử lý ngôn ngữ tự nhiên (NLP) | Tính toán biểu diễn văn bản bằng TF-IDF, lan truyền xuôi trên mạng Auto-Encoder tuyến tính và thiết kế kiến trúc, kích thước ma trận, biểu diễn one-hot cho mô hình Word2Vec (Skip-gram và CBOW). |
 
 ### 3. Bài tập mô phỏng (Mock)
 | Tên file | Nội dung | Mô tả chi tiết |
@@ -34,7 +36,7 @@ Repository này lưu trữ toàn bộ bài tập lý thuyết, bài thực hành
 | [M01 - BatchGD_Regression_Mai Hoang Hai Yen_3123580068](./M01%20-%20BatchGD_Regression_Mai%20Hoang%20Hai%20Yen_3123580068) | **M01:** Batch gradient descent regression | Tối ưu hóa mô hình hồi quy sử dụng thuật toán hạ gradient theo lô (batch gradient descent). |
 | [M02-Mock_MLP_Mai Hoang Hai Yen_3123580068](./M02-Mock_MLP_Mai%20Hoang%20Hai%20Yen_3123580068) | **M02:** Mock MLP | Bài tập tổng hợp và kiểm tra mô phỏng kiến trúc mạng đa tầng (MLP). |
 | [M03 - SGD_MLP_RNN_Mai Hoang Hai Yen_3123580068.pdf](./M03%20-%20SGD_MLP_RNN_Mai%20Hoang%20Hai%20Yen_3123580068.pdf) | **M03:** Huấn luyện SGD, MLP & RNN | Tính toán thủ công quá trình lan truyền thuận, cập nhật tham số bằng Stochastic Gradient Descent (SGD), so sánh với Batch GD, và tính toán trạng thái ẩn cho mạng MLP và RNN. |
-
+| [M04 - NLP_RNN_Mai Hoang Hai Yen_3123580068.pdf](./M04%20-%20NLP_RNN_Mai%20Hoang%20Hai%20Yen_3123580068.pdf) | **M04:** Kiểm tra NLP & RNN | Tính toán thủ công quá trình lan truyền thuận, hàm mất mát (Binary Cross-Entropy, MSE) và dự đoán phân lớp/hồi quy cho mô hình MLP trên vector nhúng, mạng Vanilla RNN (many-to-one) và bài toán phân lớp văn bản nhị phân. |
 ---
 
 ## Công nghệ và thư viện sử dụng
